@@ -23,3 +23,8 @@ utils = { workspace = true }
 env = { workspace = true }
 mistralai-workflows = { index = "pypi" }
 
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+

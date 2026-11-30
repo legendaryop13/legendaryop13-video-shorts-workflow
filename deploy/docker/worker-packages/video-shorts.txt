@@ -1,0 +1,5 @@
+# System tools for the video-shorts workflow: clip cutting, reframing, caption
+# burn-in, and audio/scene analysis all run through ffmpeg; DejaVu provides the
+# font used by the burned-in captions.
+ffmpeg
+fonts-dejavu-core
